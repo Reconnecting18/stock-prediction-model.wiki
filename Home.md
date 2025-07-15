@@ -1,10 +1,12 @@
 Welcome to the stock-prediction-model wiki!
 
 7/15/2025
+
 Current
 1. Currently working on dashboard graphs, remove weekends/holidays and polishing
 
 Hopefully finish 1-3 by August 2025
+
 Plans
 1. Consider to keep updating (Make Live Updates) (Possibly not since we want to limit website usage when we scrape)
 2. Prediction model, can predict future stocks/ticks. Visualize this in graphs clearly
